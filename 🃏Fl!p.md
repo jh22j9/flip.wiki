@@ -43,10 +43,4 @@
 
 ## UI Design
 [🔗 Fl!p UI Design | miro](https://miro.com/app/board/o9J_lhsRiNc=/?invite_link_id=812522899025)
-![flip-ui-design](https://user-images.githubusercontent.com/61128600/142762512-e75c345d-612b-4577-a5c3-7e2b04c9cafd.jpg)
-
-
-
-
-
-
+![flip-ui-design](https://user-images.githubusercontent.com/61128600/142763288-9d1cc270-d36a-47ce-b7ea-f16c16b69de1.jpg)
